@@ -19,7 +19,7 @@ function buscarCEP() {
       `;
     })
     .catch(error => {
-      document.getElementById("resultado").innerHTML = "<p>Deu erro! 😢</p>";
+      document.getElementById("resultado").innerHTML = "<p>Deu erro</p>";
       console.error("Erro:", error);
     });
 }
